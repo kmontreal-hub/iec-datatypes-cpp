@@ -1,0 +1,79 @@
+{
+  "name": "iec-datatypes-cpp",
+  "displayName": "IEC Datatypes for C/C++",
+  "description": "Adds IEC 61131-3 datatypes and B&R Automation Studio keywords with syntax highlighting and autocomplete for C/C++ files in AS Code",
+  "version": "0.0.1",
+  "publisher": "example",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/iec-datatypes-cpp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/iec-datatypes-cpp/issues"
+  },
+  "homepage": "https://github.com/your-username/iec-datatypes-cpp#readme",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": [
+    "iec",
+    "61131-3",
+    "automation",
+    "br",
+    "bernecker-ranier",
+    "as-code",
+    "c",
+    "cpp"
+  ],
+  "activationEvents": [
+    "onLanguage:cpp",
+    "onLanguage:c",
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "iec-datatypes.forceGrammar",
+        "title": "Force IEC Grammar Injection",
+        "category": "IEC Datatypes"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "c",
+        "scopeName": "source.c.iec",
+        "path": "./syntaxes/c.tmLanguage.json",
+        "injectTo": [
+          "source.c"
+        ]
+      },
+      {
+        "language": "cpp", 
+        "scopeName": "source.cpp.iec",
+        "path": "./syntaxes/cpp.tmLanguage.json",
+        "injectTo": [
+          "source.cpp"
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js",
+    "package": "npx vsce package --allow-missing-repository"
+  },
+  "devDependencies": {
+    "@types/node": "14.x",
+    "@types/vscode": "^1.60.0",
+    "@vscode/vsce": "^3.6.0",
+    "typescript": "^4.3.5"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "IEC Datatypes Theme",
+  "type": "dark",
+  "colors": {},
+  "tokenColors": [
+    {
+      "name": "IEC Keywords",
+      "scope": [
+        "keyword.other.c",
+        "keyword.other.cpp",
+        "storage.type.c",
+        "storage.type.cpp"
+      ],
+      "settings": {
+        "foreground": "#569CD6"
+      }
+    },
+    {
+      "name": "IEC Datatypes",
+      "scope": [
+        "entity.name.type.iec",
+        "support.type.iec"
+      ],
+      "settings": {
+        "foreground": "#569CD6"
+      }
+    }
+  ],
+  "semanticTokenColors": {
+    "*.iec": "#569CD6"
+  }
+} 
