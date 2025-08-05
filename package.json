@@ -6,12 +6,12 @@
   "publisher": "example",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/iec-datatypes-cpp.git"
+    "url": "https://github.com/kmontreal-hub/iec-datatypes-cpp.git"
   },
   "bugs": {
-    "url": "https://github.com/your-username/iec-datatypes-cpp/issues"
+    "url": "https://github.com/kmontreal-hub/iec-datatypes-cpp/issues"
   },
-  "homepage": "https://github.com/your-username/iec-datatypes-cpp#readme",
+  "homepage": "https://github.com/kmontreal-hub/iec-datatypes-cpp#readme",
   "engines": {
     "vscode": "^1.60.0"
   },

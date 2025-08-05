@@ -33,7 +33,7 @@ A VS Code extension that adds syntax highlighting and autocomplete for IEC 61131
 ## 🚀 Installation
 
 ### For AS Code Users
-1. Download the `.vsix` file from the [Releases](https://github.com/your-username/iec-datatypes-cpp/releases) page
+1. Download the `.vsix` file from the [Releases](https://github.com/kmontreal-hub/iec-datatypes-cpp/releases) page
 2. Open AS Code
 3. Go to Extensions (Ctrl+Shift+X)
 4. Click "..." (More Actions)
@@ -42,7 +42,7 @@ A VS Code extension that adds syntax highlighting and autocomplete for IEC 61131
 7. Restart AS Code
 
 ### For VS Code Users
-1. Download the `.vsix` file from the [Releases](https://github.com/your-username/iec-datatypes-cpp/releases) page
+1. Download the `.vsix` file from the [Releases](https://github.com/kmontreal-hub/iec-datatypes-cpp/releases) page
 2. Open VS Code
 3. Go to Extensions (Ctrl+Shift+X)
 4. Click "..." (More Actions)
@@ -59,7 +59,7 @@ A VS Code extension that adds syntax highlighting and autocomplete for IEC 61131
 ### Setup
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/iec-datatypes-cpp.git
+git clone https://github.com/kmontreal-hub/iec-datatypes-cpp.git
 cd iec-datatypes-cpp
 
 # Install dependencies
@@ -141,7 +141,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have questions:
 
-1. Check the [Issues](https://github.com/your-username/iec-datatypes-cpp/issues) page
+1. Check the [Issues](https://github.com/kmontreal-hub/iec-datatypes-cpp/issues) page
 2. Create a new issue with detailed information
 3. Include your AS Code/VS Code version and operating system
 
